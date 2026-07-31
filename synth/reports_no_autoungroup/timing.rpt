@@ -1,0 +1,424 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : vending_top
+Version: X-2025.06-SP2
+Date   : Fri Jul 31 15:51:32 2026
+****************************************
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: cancel (input port clocked by clk)
+  Endpoint: error (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     3.00       3.00 r
+  cancel (in)                              0.01       3.01 r
+  U183/Y (INVX1_RVT)                       0.04       3.05 f
+  U184/Y (AND3X1_RVT)                      0.06       3.11 f
+  U185/Y (AND2X1_RVT)                      0.05       3.15 f
+  error (out)                              0.00       3.15 f
+  data arrival time                                   3.15
+
+  clock clk (rise edge)                    8.00       8.00
+  clock network delay (ideal)              0.00       8.00
+  clock uncertainty                       -0.50       7.50
+  output external delay                   -3.00       4.50
+  data required time                                  4.50
+  -----------------------------------------------------------
+  data required time                                  4.50
+  data arrival time                                  -3.15
+  -----------------------------------------------------------
+  slack (MET)                                         1.35
+
+
+  Startpoint: cancel (input port clocked by clk)
+  Endpoint: dispense (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     3.00       3.00 r
+  cancel (in)                              0.01       3.01 r
+  U175/Y (NOR2X0_RVT)                      0.08       3.08 f
+  U178/Y (AND3X1_RVT)                      0.07       3.15 f
+  dispense (out)                           0.00       3.15 f
+  data arrival time                                   3.15
+
+  clock clk (rise edge)                    8.00       8.00
+  clock network delay (ideal)              0.00       8.00
+  clock uncertainty                       -0.50       7.50
+  output external delay                   -3.00       4.50
+  data required time                                  4.50
+  -----------------------------------------------------------
+  data required time                                  4.50
+  data arrival time                                  -3.15
+  -----------------------------------------------------------
+  slack (MET)                                         1.35
+
+
+  Startpoint: coin_in[1] (input port clocked by clk)
+  Endpoint: u_credit_reg/credit_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    3.00       3.00 r
+  coin_in[1] (in)                                         0.01       3.01 r
+  U265/Y (INVX0_RVT)                                      0.05       3.06 f
+  U266/Y (NAND2X0_RVT)                                    0.07       3.12 r
+  U267/Y (INVX0_RVT)                                      0.04       3.16 f
+  U273/Y (AO22X1_RVT)                                     0.05       3.21 f
+  U277/Y (AO22X1_RVT)                                     0.05       3.26 f
+  U281/Y (NAND2X0_RVT)                                    0.04       3.29 r
+  U282/Y (NAND2X0_RVT)                                    0.04       3.33 f
+  U288/Y (NAND2X0_RVT)                                    0.05       3.38 r
+  U290/Y (NAND3X0_RVT)                                    0.05       3.43 f
+  U294/Y (INVX0_RVT)                                      0.04       3.47 r
+  U295/Y (OA21X1_RVT)                                     0.06       3.53 r
+  U300/Y (OA222X1_RVT)                                    0.07       3.60 r
+  U303/Y (OR3X1_RVT)                                      0.06       3.65 r
+  U174/Y (NAND2X0_RVT)                                    0.03       3.69 f
+  U172/Y (AND2X1_RVT)                                     0.05       3.73 f
+  U307/SO (HADDX1_RVT)                                    0.08       3.81 r
+  U308/Y (AND2X1_RVT)                                     0.04       3.85 r
+  u_credit_reg/credit_reg[7]/D (DFFX1_RVT)                0.01       3.86 r
+  data arrival time                                                  3.86
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  clock uncertainty                                      -0.50       7.50
+  u_credit_reg/credit_reg[7]/CLK (DFFX1_RVT)              0.00       7.50 r
+  library setup time                                     -0.03       7.47
+  data required time                                                 7.47
+  --------------------------------------------------------------------------
+  data required time                                                 7.47
+  data arrival time                                                 -3.86
+  --------------------------------------------------------------------------
+  slack (MET)                                                        3.61
+
+
+  Startpoint: coin_in[1] (input port clocked by clk)
+  Endpoint: u_credit_reg/credit_reg[6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    3.00       3.00 r
+  coin_in[1] (in)                                         0.01       3.01 r
+  U265/Y (INVX0_RVT)                                      0.05       3.06 f
+  U266/Y (NAND2X0_RVT)                                    0.07       3.12 r
+  U267/Y (INVX0_RVT)                                      0.04       3.16 f
+  U273/Y (AO22X1_RVT)                                     0.05       3.21 f
+  U277/Y (AO22X1_RVT)                                     0.05       3.26 f
+  U281/Y (NAND2X0_RVT)                                    0.04       3.29 r
+  U282/Y (NAND2X0_RVT)                                    0.04       3.33 f
+  U288/Y (NAND2X0_RVT)                                    0.05       3.38 r
+  U290/Y (NAND3X0_RVT)                                    0.05       3.43 f
+  U294/Y (INVX0_RVT)                                      0.04       3.47 r
+  U295/Y (OA21X1_RVT)                                     0.06       3.53 r
+  U300/Y (OA222X1_RVT)                                    0.07       3.60 r
+  U303/Y (OR3X1_RVT)                                      0.06       3.65 r
+  U304/Y (NAND3X0_RVT)                                    0.05       3.70 f
+  U305/Y (INVX0_RVT)                                      0.03       3.74 r
+  U306/Y (OA221X1_RVT)                                    0.06       3.80 r
+  u_credit_reg/credit_reg[6]/D (DFFX1_RVT)                0.01       3.81 r
+  data arrival time                                                  3.81
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  clock uncertainty                                      -0.50       7.50
+  u_credit_reg/credit_reg[6]/CLK (DFFX1_RVT)              0.00       7.50 r
+  library setup time                                     -0.03       7.47
+  data required time                                                 7.47
+  --------------------------------------------------------------------------
+  data required time                                                 7.47
+  data arrival time                                                 -3.81
+  --------------------------------------------------------------------------
+  slack (MET)                                                        3.66
+
+
+  Startpoint: coin_in[1] (input port clocked by clk)
+  Endpoint: u_credit_reg/credit_reg[5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    3.00       3.00 r
+  coin_in[1] (in)                                         0.01       3.01 r
+  U265/Y (INVX0_RVT)                                      0.05       3.06 f
+  U266/Y (NAND2X0_RVT)                                    0.07       3.12 r
+  U267/Y (INVX0_RVT)                                      0.04       3.16 f
+  U273/Y (AO22X1_RVT)                                     0.05       3.21 f
+  U277/Y (AO22X1_RVT)                                     0.05       3.26 f
+  U281/Y (NAND2X0_RVT)                                    0.04       3.29 r
+  U282/Y (NAND2X0_RVT)                                    0.04       3.33 f
+  U288/Y (NAND2X0_RVT)                                    0.05       3.38 r
+  U290/Y (NAND3X0_RVT)                                    0.05       3.43 f
+  U294/Y (INVX0_RVT)                                      0.04       3.47 r
+  U295/Y (OA21X1_RVT)                                     0.06       3.53 r
+  U296/Y (INVX0_RVT)                                      0.03       3.56 f
+  U297/Y (AO221X1_RVT)                                    0.06       3.62 f
+  U298/Y (INVX0_RVT)                                      0.03       3.65 r
+  U299/Y (OA221X1_RVT)                                    0.06       3.71 r
+  u_credit_reg/credit_reg[5]/D (DFFX1_RVT)                0.01       3.72 r
+  data arrival time                                                  3.72
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  clock uncertainty                                      -0.50       7.50
+  u_credit_reg/credit_reg[5]/CLK (DFFX1_RVT)              0.00       7.50 r
+  library setup time                                     -0.03       7.47
+  data required time                                                 7.47
+  --------------------------------------------------------------------------
+  data required time                                                 7.47
+  data arrival time                                                 -3.72
+  --------------------------------------------------------------------------
+  slack (MET)                                                        3.75
+
+
+  Startpoint: coin_in[1] (input port clocked by clk)
+  Endpoint: u_credit_reg/credit_reg[4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    3.00       3.00 f
+  coin_in[1] (in)                                         0.01       3.01 f
+  U265/Y (INVX0_RVT)                                      0.05       3.05 r
+  U266/Y (NAND2X0_RVT)                                    0.06       3.12 f
+  U267/Y (INVX0_RVT)                                      0.04       3.16 r
+  U273/Y (AO22X1_RVT)                                     0.05       3.22 r
+  U277/Y (AO22X1_RVT)                                     0.05       3.27 r
+  U281/Y (NAND2X0_RVT)                                    0.04       3.31 f
+  U282/Y (NAND2X0_RVT)                                    0.05       3.35 r
+  U288/Y (NAND2X0_RVT)                                    0.04       3.39 f
+  U290/Y (NAND3X0_RVT)                                    0.04       3.44 r
+  U291/Y (NAND3X0_RVT)                                    0.05       3.49 f
+  U292/Y (INVX0_RVT)                                      0.03       3.52 r
+  U293/Y (OA221X1_RVT)                                    0.06       3.58 r
+  u_credit_reg/credit_reg[4]/D (DFFX1_RVT)                0.01       3.60 r
+  data arrival time                                                  3.60
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  clock uncertainty                                      -0.50       7.50
+  u_credit_reg/credit_reg[4]/CLK (DFFX1_RVT)              0.00       7.50 r
+  library setup time                                     -0.03       7.47
+  data required time                                                 7.47
+  --------------------------------------------------------------------------
+  data required time                                                 7.47
+  data arrival time                                                 -3.60
+  --------------------------------------------------------------------------
+  slack (MET)                                                        3.87
+
+
+  Startpoint: coin_in[1] (input port clocked by clk)
+  Endpoint: u_credit_reg/credit_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    3.00       3.00 f
+  coin_in[1] (in)                                         0.01       3.01 f
+  U265/Y (INVX0_RVT)                                      0.05       3.05 r
+  U266/Y (NAND2X0_RVT)                                    0.06       3.12 f
+  U267/Y (INVX0_RVT)                                      0.04       3.16 r
+  U273/Y (AO22X1_RVT)                                     0.05       3.22 r
+  U277/Y (AO22X1_RVT)                                     0.05       3.27 r
+  U281/Y (NAND2X0_RVT)                                    0.04       3.31 f
+  U282/Y (NAND2X0_RVT)                                    0.05       3.35 r
+  U284/Y (NAND3X0_RVT)                                    0.05       3.41 f
+  U285/Y (INVX0_RVT)                                      0.03       3.44 r
+  U286/Y (OA221X1_RVT)                                    0.06       3.50 r
+  u_credit_reg/credit_reg[3]/D (DFFX1_RVT)                0.01       3.51 r
+  data arrival time                                                  3.51
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  clock uncertainty                                      -0.50       7.50
+  u_credit_reg/credit_reg[3]/CLK (DFFX1_RVT)              0.00       7.50 r
+  library setup time                                     -0.03       7.47
+  data required time                                                 7.47
+  --------------------------------------------------------------------------
+  data required time                                                 7.47
+  data arrival time                                                 -3.51
+  --------------------------------------------------------------------------
+  slack (MET)                                                        3.95
+
+
+  Startpoint: rst (input port clocked by clk)
+  Endpoint: change_out_reg[0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     3.00       3.00 r
+  rst (in)                                 0.01       3.01 r
+  U169/Y (INVX0_RVT)                       0.08       3.09 f
+  U180/Y (NBUFFX2_RVT)                     0.09       3.19 f
+  U310/Y (NAND2X0_RVT)                     0.07       3.25 r
+  U311/Y (AND3X1_RVT)                      0.07       3.33 r
+  U312/Y (AO22X1_RVT)                      0.07       3.40 r
+  U315/Y (AO222X1_RVT)                     0.08       3.49 r
+  change_out_reg[0]/D (DFFX1_RVT)          0.01       3.50 r
+  data arrival time                                   3.50
+
+  clock clk (rise edge)                    8.00       8.00
+  clock network delay (ideal)              0.00       8.00
+  clock uncertainty                       -0.50       7.50
+  change_out_reg[0]/CLK (DFFX1_RVT)        0.00       7.50 r
+  library setup time                      -0.03       7.47
+  data required time                                  7.47
+  -----------------------------------------------------------
+  data required time                                  7.47
+  data arrival time                                  -3.50
+  -----------------------------------------------------------
+  slack (MET)                                         3.97
+
+
+  Startpoint: rst (input port clocked by clk)
+  Endpoint: change_out_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     3.00       3.00 r
+  rst (in)                                 0.01       3.01 r
+  U169/Y (INVX0_RVT)                       0.08       3.09 f
+  U180/Y (NBUFFX2_RVT)                     0.09       3.19 f
+  U310/Y (NAND2X0_RVT)                     0.07       3.25 r
+  U311/Y (AND3X1_RVT)                      0.07       3.33 r
+  U326/Y (AO22X1_RVT)                      0.07       3.40 r
+  U328/Y (AO21X1_RVT)                      0.05       3.45 r
+  change_out_reg[7]/D (DFFX1_RVT)          0.01       3.47 r
+  data arrival time                                   3.47
+
+  clock clk (rise edge)                    8.00       8.00
+  clock network delay (ideal)              0.00       8.00
+  clock uncertainty                       -0.50       7.50
+  change_out_reg[7]/CLK (DFFX1_RVT)        0.00       7.50 r
+  library setup time                      -0.03       7.47
+  data required time                                  7.47
+  -----------------------------------------------------------
+  data required time                                  7.47
+  data arrival time                                  -3.47
+  -----------------------------------------------------------
+  slack (MET)                                         4.00
+
+
+  Startpoint: rst (input port clocked by clk)
+  Endpoint: u_memory/mem_reg[1][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  vending_top        8000                  saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    3.00       3.00 r
+  rst (in)                                                0.01       3.01 r
+  U169/Y (INVX0_RVT)                                      0.08       3.09 f
+  U180/Y (NBUFFX2_RVT)                                    0.09       3.19 f
+  U247/Y (AO222X1_RVT)                                    0.11       3.29 f
+  U248/Y (INVX0_RVT)                                      0.05       3.34 r
+  U250/Y (AND2X1_RVT)                                     0.05       3.39 r
+  U251/Y (AO22X1_RVT)                                     0.05       3.44 r
+  u_memory/mem_reg[1][1]/D (DFFX1_RVT)                    0.01       3.45 r
+  data arrival time                                                  3.45
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  clock uncertainty                                      -0.50       7.50
+  u_memory/mem_reg[1][1]/CLK (DFFX1_RVT)                  0.00       7.50 r
+  library setup time                                     -0.03       7.47
+  data required time                                                 7.47
+  --------------------------------------------------------------------------
+  data required time                                                 7.47
+  data arrival time                                                 -3.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                        4.01
+
+
+1

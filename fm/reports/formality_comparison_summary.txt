@@ -1,0 +1,36 @@
+Comparacao de equivalencia formal com e sem -no_autoungroup
+
+1. Versao com -no_autoungroup
+- Netlist: synth/vending_top_netlist.v
+- SVF: synth/reports/default.svf
+- Script: fm/formality.tcl
+- Veredito: Verification SUCCEEDED
+- Compare points: 75
+- Passing points: 75
+  - Portas: 21
+  - DFFs: 54
+- Failing points: 0
+- Unmatched points: 0
+- SVF accepted: 59
+- SVF rejected: 0
+- CPU usage: 2.56 seconds
+- Elapsed time: 2 seconds
+
+2. Versao sem -no_autoungroup
+- Netlist: synth/vending_top_netlist_no_autoungroup.v
+- SVF: synth/reports_no_autoungroup/default_no_autoungroup.svf
+- Script: fm/formality_no_autoungroup.tcl
+- Veredito: Verification SUCCEEDED
+- Compare points: 75
+- Passing points: 75
+  - Portas: 21
+  - DFFs: 54
+- Failing points: 0
+- Unmatched points: 0
+- SVF accepted: 65
+- SVF rejected: 0
+- CPU usage: 2.42 seconds
+- Elapsed time: 2 seconds
+
+Conclusao:
+As duas netlists foram equivalentes ao RTL. A remocao da opcao -no_autoungroup alterou a quantidade de operacoes SVF aceitas, de 59 para 65, mas nao gerou failing points, unmatched points ou rejeicoes de SVF. Portanto, as duas estrategias de sintese preservaram o comportamento funcional do design.
